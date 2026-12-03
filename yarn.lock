@@ -2966,6 +2966,11 @@ tslib@^2.4.0:
   resolved "https://registry.yarnpkg.com/tslib/-/tslib-2.8.1.tgz#612efe4ed235d567e8aba5f2a5fab70280ade83f"
   integrity sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==
 
+ts-only@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/ts-only/-/ts-only-2.0.0.tgz#c03bc149de64ce4c441575eee375e20fdc40e4a9"
+  integrity sha512-mhhNRW6GaVq2QoHquOKQ8zRKB2YK+v86u2k+J8Md4IO2zEJfi1uKhtQBS/FhQlhyGxx79zZkqAc6nR0NrU2R3Q==
+
 tsx@^4.19.4:
   version "4.19.4"
   resolved "https://registry.yarnpkg.com/tsx/-/tsx-4.19.4.tgz#647b4141f4fdd9d773a9b564876773d2846901f4"
